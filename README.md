@@ -11,9 +11,9 @@
 </p>
 
 ---
-🎓 3rd-year student exploring full-stack development<br>
-☁️ Working toward becoming a Cloud Engineer<br>
-🔭 Currently learning TypeScript, React, and AWS architecture
+<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2370a5fd&width=20" alt="graduation cap" /> 3rd-year student exploring full-stack development<br>
+<img src="https://api.iconify.design/lucide/cloud.svg?color=%2370a5fd&width=20" alt="cloud" /> Working toward becoming a Cloud Engineer<br>
+<img src="https://api.iconify.design/lucide/telescope.svg?color=%2370a5fd&width=20" alt="telescope" /> Currently learning TypeScript, React, and AWS architecture
 
 
 ---
