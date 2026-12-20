@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16161e,100:38bdae&height=200&section=header" width="100%" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8D28A,100:FAF0BE&height=200&section=header" width="100%" alt="header" />
 </p>
 
 <h1 align="center">Hi, I'm Jimrie Parado</h1>
@@ -82,5 +82,5 @@
 
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16161e,100:38bdae&height=120&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8D28A,100:FAF0BE&height=120&section=footer" width="100%" alt="footer" />
 </p>
